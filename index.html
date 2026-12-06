@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jakob Kamm – Projects</title>
+<meta name="description" content="Jakob Kamm, 18, founder of ZeroHost. Apps, web apps, drones and other things I built.">
+<style>
+  :root {
+    --bg:#f4f5f7; --card:#ffffff; --text:#15191e; --muted:#606b77; --line:#e3e7eb;
+    --accent:#2f5d86; --accent-soft:#e8f0f7; --shadow:0 1px 2px rgba(16,24,40,.05), 0 8px 24px rgba(16,24,40,.06);
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+
+  /* hero */
+  .hero { background:linear-gradient(135deg,#1d3550 0%,#2f5d86 60%,#4f86b3 100%); color:#fff; }
+  .hero-inner { max-width:980px; margin:0 auto; padding:72px 24px 64px; }
+  .hero h1 { font-size:clamp(2.2rem,5vw,3.2rem); line-height:1.1; margin:0 0 10px; letter-spacing:-0.03em; }
+  .hero .meta { opacity:.85; margin:0 0 22px; }
+  .hero .intro { max-width:640px; font-size:1.08rem; opacity:.95; margin:0 0 28px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; }
+  .pill { display:inline-flex; align-items:center; gap:6px; padding:9px 16px; border-radius:999px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28); text-decoration:none; font-weight:600; font-size:.95rem; transition:background .15s; }
+  .pill:hover { background:rgba(255,255,255,.26); }
+
+  main { max-width:980px; margin:0 auto; padding:0 24px 80px; }
+  .section-title { font-size:.8rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:56px 0 16px; }
+
+  /* cards */
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); text-decoration:none; overflow:hidden; transition:transform .18s ease, box-shadow .18s ease, border-color .18s; }
+  a.card:hover { transform:translateY(-3px); box-shadow:0 2px 4px rgba(16,24,40,.06), 0 16px 40px rgba(16,24,40,.12); border-color:#c9d6e2; }
+  .card-body { padding:22px 24px 24px; }
+  .card h3 { font-size:1.2rem; margin:0 0 6px; letter-spacing:-0.01em; }
+  .card p { margin:0 0 12px; color:#2e3640; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+  .chip { font-size:.78rem; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 10px; border-radius:999px; }
+  .cta { font-weight:700; color:var(--accent); font-size:.95rem; }
+  .card:hover .cta { text-decoration:underline; }
+  .note { font-size:.88rem; color:var(--muted); }
+
+  /* featured */
+  .featured { margin-top:-36px; position:relative; border:2px solid var(--accent); }
+  .featured .card-body { padding:28px 30px; }
+  .featured h3 { font-size:1.45rem; }
+  .featured .links { display:flex; flex-wrap:wrap; gap:18px; margin-top:6px; }
+  .featured .links a { font-weight:700; color:var(--accent); text-decoration:none; }
+  .featured .links a:hover { text-decoration:underline; }
+
+  /* image areas */
+  .media { display:flex; justify-content:center; align-items:flex-end; gap:14px; padding:22px 22px 0; background:linear-gradient(180deg,#eef2f6,#e3e9ef); height:250px; overflow:hidden; }
+  .media img { height:240px; border-radius:14px 14px 0 0; box-shadow:0 6px 18px rgba(16,24,40,.18); }
+  .media.photo { padding:0; height:260px; gap:0; background:#dfe5eb; }
+  .media.photo img { height:100%; width:50%; object-fit:cover; border-radius:0; box-shadow:none; }
+
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+  .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; margin-top:20px; }
+
+  .school ul { margin:0; padding-left:20px; }
+  .school li { margin-bottom:6px; }
+
+  footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:64px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Jakob Kamm</h1>
+    <p class="meta">18 · Erbach near Ulm, Germany · Founder of ZeroHost · Abitur in 2027</p>
+    <p class="intro">I like building things myself, from apps and web apps to drones. Most of my software I build by directing AI coding agents (Google Antigravity, and Claude Code since October 2026).</p>
+    <div class="pills">
+      <a class="pill" href="https://zerohost.de">zerohost.de ↗</a>
+      <a class="pill" href="https://www.linkedin.com/in/jakob-kamm-213948446/">LinkedIn ↗</a>
+      <a class="pill" href="https://github.com/epx-ducky">GitHub ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="card featured">
+    <div class="card-body">
+      <div class="chips"><span class="chip">Building now</span><span class="chip">Since Sep 2026</span><span class="chip">Python · MLX · macOS</span></div>
+      <h3>ZeroHost – private AI that runs inside the office</h3>
+      <p>Software that turns the Macs an office already owns into a private AI for the whole team. No data leaves the building. Chat with company files, agents that answer emails and fill in Word templates, and our own inference server (Owlsight) that can split one model across two Macs. Signed Mac app, version 1.1.2, free to download.</p>
+      <div class="links">
+        <a href="https://zerohost.de">Website ↗</a>
+        <a href="https://github.com/epx-ducky/zerohost-install">Installer on GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">Things I built before</div>
+
+  <div class="grid2">
+    <a class="card" href="https://github.com/epx-ducky/portfolio/tree/main/projects/comonut">
+      <div class="media">
+        <img src="images/comonut_feed.jpg" alt="Comonut town feed with waste calendar and issue reporting">
+        <img src="images/comonut_activities.jpg" alt="Comonut list of sports fields and activities">
+      </div>
+      <div class="card-body">
+        <div class="chips"><span class="chip">iOS</span><span class="chip">Swift</span></div>
+        <h3>Comonut</h3>
+        <p>A community app for my town: sports field bookings, local events, the waste calendar and reporting problems in town. The goal was to get people, especially young people, to do more things together again.</p>
+        <span class="cta">View on GitHub →</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/epx-ducky/portfolio/tree/main/projects/1percent-method">
+      <div class="media">
+        <img src="images/one_percent_main.jpg" alt="1% Method main screen with daily impact">
+        <img src="images/one_percent_stats.jpg" alt="1% Method statistics screen">
+      </div>
+      <div class="card-body">
+        <div class="chips"><span class="chip">iOS</span><span class="chip">Swift</span></div>
+        <h3>Crewth (1% Method)</h3>
+        <p>A habit tracker based on the idea from "Atomic Habits": get 1% better every day. Daily impact, statistics, progress graphs and screen time management.</p>
+        <span class="cta">View on GitHub →</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/epx-ducky/portfolio/tree/main/projects/personalmanager">
+      <div class="media">
+        <img src="images/personal_manager_timeline.jpg" alt="PersonalManager timeline view">
+        <img src="images/personal_manager_profile.jpg" alt="PersonalManager profile with XP">
+      </div>
+      <div class="card-body">
+        <div class="chips"><span class="chip">iOS</span><span class="chip">SwiftUI</span></div>
+        <h3>PersonalManager</h3>
+        <p>Tasks, a timeline of my school day and screen time management in one app, with streaks and XP to stay motivated.</p>
+        <span class="cta">View on GitHub →</span>
+      </div>
+    </a>
+
+    <div class="card">
+      <div class="media photo">
+        <img src="images/fpv_drone_long_range.jpg" alt="Finished long-range FPV drone">
+        <img src="images/fpv_drone_whoop.jpg" alt="3D-printed short-range drone">
+      </div>
+      <div class="card-body">
+        <div class="chips"><span class="chip">Fusion 360</span><span class="chip">ArduPilot</span><span class="chip">Hardware</span></div>
+        <h3>FPV drones, built from scratch</h3>
+        <p>Last winter I taught myself CAD and built two FPV drones: I designed the frames in Fusion 360 (the long-range frame is milled from carbon, the short-range one is 3D-printed), soldered the electronics and set up the flight controller with ArduPilot.</p>
+        <span class="note">Hardware project, no code repository</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <a class="card" href="https://github.com/epx-ducky/portfolio/tree/main/projects/notenkorriegiere/webapp">
+      <div class="card-body">
+        <div class="chips"><span class="chip">Web app</span><span class="chip">Next.js</span></div>
+        <h3>Grading assistant</h3>
+        <p>Teachers upload photos of handwritten tests, the app reads the text and gives AI feedback, with a print-ready PDF.</p>
+        <span class="cta">View on GitHub →</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/epx-ducky/portfolio/tree/main/projects/grady">
+      <div class="card-body">
+        <div class="chips"><span class="chip">Web app</span><span class="chip">AI</span></div>
+        <h3>Grady</h3>
+        <p>An AI study system that helps students keep track of their grades, plan for exams and practice with AI-generated questions.</p>
+        <span class="cta">View on GitHub →</span>
+      </div>
+    </a>
+    <div class="card">
+      <div class="card-body">
+        <div class="chips"><span class="chip">Python</span><span class="chip">AI</span></div>
+        <h3>Trading bot</h3>
+        <p>An automated trading system that reads financial news with AI and adjusts its own risk settings. Paper trading only, with virtual money.</p>
+        <span class="note">Code is private (contains API keys)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">School</div>
+  <div class="card school">
+    <div class="card-body">
+      <ul>
+        <li>KSE Ehingen, Abitur (German high school diploma) in 2027</li>
+        <li>Last year's average: 1.6 (German scale, 1.0 is the best grade)</li>
+        <li>Math 14/15 points, Physics 14/15, Business Informatics 13/15</li>
+        <li>Paid math tutor in my school's tutoring program</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>Jakob Kamm · Erbach, Germany</footer>
+</main>
+</body>
+</html>
